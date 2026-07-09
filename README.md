@@ -73,20 +73,6 @@ Full-stack ordering platform for home-based food businesses, integrating WhatsAp
 - Scalable APIs with **Node.js, Express, MongoDB**, JWT-secured authentication
 - `React` `Node.js` `MongoDB` `WhatsApp API`
 
----
-
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=default&count_private=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mishapatel03&theme=default" alt="GitHub Streak" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mishapatel03&layout=compact&theme=default" alt="Top Languages" />
-</p>
-
----
 
 ### 🤝 Connect With Me
 
