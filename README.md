@@ -79,11 +79,11 @@ Full-stack ordering platform for home-based food businesses, integrating WhatsAp
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=default&count_private=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=default" alt="GitHub Streak" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mishapatel03&theme=default" alt="GitHub Streak" height="165"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=default" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mishapatel03&layout=compact&theme=default" alt="Top Languages" />
 </p>
 
 ---
@@ -91,7 +91,7 @@ Full-stack ordering platform for home-based food businesses, integrating WhatsAp
 ### 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/misha-patel-0311/" target="_blank">
+  <a href="https://www.linkedin.com/in/er-misha-patel/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:misha.ptl1999@gmail.com">
