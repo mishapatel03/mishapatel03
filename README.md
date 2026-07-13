@@ -52,7 +52,7 @@
 
 ### 🌟 Featured Projects
 
-#### 🔐 [Blockchain-Based Document Signing Platform](https://github.com/misha-patel)
+#### 🔐 [Blockchain-Based Document Signing Platform](https://github.com/mishapatel03/blocksign)
 A decentralized document signing platform enabling multi-party contract signing with cryptographic proof and immutable audit trails on Ethereum.
 - Backend built with **Java 17 + Spring Boot**, exposing REST APIs for a multi-tenant signing workflow
 - State-driven signing engine (Pending → Signed → Declined → Executed) using **Strategy & Factory design patterns**
@@ -61,18 +61,17 @@ A decentralized document signing platform enabling multi-party contract signing 
 - Deployed on **AWS ECS Fargate** with CloudWatch monitoring, Cognito auth, and Spring Cloud Gateway routing
 - `Java` `Spring Boot` `React` `Web3.js` `AWS` `Kafka` `PostgreSQL`
 
-#### 📊 [FinStream – Real-Time Financial Monitoring System](https://github.com/ozzyozbourne/FinStream)
+#### 📊 [FinStream – Real-Time Financial Monitoring System](https://github.com/mishapatel03/FinStream)
 Event-driven, real-time financial data dashboard with sub-second visualization latency.
 - WebSocket-based architecture for high-throughput financial data streams
 - Scalable React + Redux frontend managing real-time state from distributed backend services
 - `React` `Redux` `WebSockets` `Real-time Systems`
 
-#### 🍛 [Kurry Kitchen](https://kurrykitchen-1f3cc.web.app/)
-Full-stack ordering platform for home-based food businesses, integrating WhatsApp (Meta) APIs.
+#### 🍛 [Kurry Kitchen](https://github.com/mishapatel03/Kurry_kitchen)
+Full-stack ordering platform for home-based food businesses, integrating WhatsApp (Meta) APIs. [Live Demo →](https://kurrykitchen-1f3cc.web.app/)
 - Role-based dashboards for customers and sellers with real-time order tracking and analytics
 - Scalable APIs with **Node.js, Express, MongoDB**, JWT-secured authentication
 - `React` `Node.js` `MongoDB` `WhatsApp API`
-
 
 ### 🤝 Connect With Me
 
