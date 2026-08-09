@@ -52,15 +52,19 @@
 
 ### 🌟 Featured Projects
 
-#### 🔐 [Blockchain-Based Document Signing Platform](https://github.com/mishapatel03/blocksign)
-A decentralized document signing platform enabling multi-party contract signing with cryptographic proof and immutable audit trails on Ethereum.
-- Backend built with **Java 17 + Spring Boot**, exposing REST APIs for a multi-tenant signing workflow
-- State-driven signing engine (Pending → Signed → Declined → Executed) using **Strategy & Factory design patterns**
-- **EIP-712** cryptographic signature validation, **AWS S3 + KMS** encrypted document pipeline with SHA-256 hashing
-- **Kafka** streaming for immutable audit events, **SQS/SNS** for resilient async processing
-- Deployed on **AWS ECS Fargate** with CloudWatch monitoring, Cognito auth, and Spring Cloud Gateway routing
-- `Java` `Spring Boot` `React` `Web3.js` `AWS` `Kafka` `PostgreSQL`
+#### 🤖 [SignSage — AI-Powered Document Signing Platform](https://github.com/mishapatel03/signsageai-backend)
 
+An AI-powered document signing platform that combines secure e-signature workflows with **RAG-powered contract intelligence and agentic AI** for document analysis, risk detection, and clause comparison.
+
+- Built a secure multi-party signing workflow with **Java 21 + Spring Boot**, JWT authentication, role-based authorization, signer invitations, signature capture, document versioning, and audit history
+- **AWS S3 + PDFBox** pipeline for validated PDF storage, document processing, signature embedding, and generation of completed contracts
+- **RAG-based contract assistant** using **Spring AI, Claude, ONNX embeddings, and PostgreSQL + pgvector** to answer natural-language questions with page-level document citations
+- AI-powered **risk analysis and clause comparison** to identify potentially problematic terms, score contract risk, and compare clauses across document versions
+- **Agentic AI assistant** with persistent conversation memory for multi-step document analysis and context-aware contract workflows
+- React/TypeScript frontend with **Tailwind CSS, shadcn/ui, React Router, and interactive signing workflows**, containerized with Docker for reproducible deployment
+- `Java` `Spring Boot` `React` `TypeScript` `PostgreSQL` `pgvector` `Spring AI` `Claude` `RAG` `AWS S3` `PDFBox` `Docker`
+
+  
 #### 📊 [FinStream – Real-Time Financial Monitoring System](https://github.com/mishapatel03/FinStream)
 Event-driven, real-time financial data dashboard with sub-second visualization latency.
 - WebSocket-based architecture for high-throughput financial data streams
